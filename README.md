@@ -1,56 +1,35 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/01/bungo-stray-dogs-dazai-dark-era.jpg?q=50&fit=crop&w=1600&h=900&dpr=1.5" width="800" alt="Kemoo Banner">
-</p>
+# Kareem Zanaty
 
-<h1 align="center">👋 Hey, I'm <strong>0xKmzex</strong></h1>
+**Junior Penetration Tester | Web & API Security | Bug Bounty Researcher**
 
-<p align="center">
-  <b>Bug Bounty Hunter | Web Security Researcher | CTF Player</b><br>
-  <i>Focused on practical vulnerability discovery and exploit development.</i>
-</p>
+Based in Egypt. I test web applications and APIs for security vulnerabilities, with a focus on practical, manually verified findings.
 
----
+## Experience
 
-### 🧠 About Me
-- 🔍 Passionate about **Web Security**, **CTFs**, and **Exploit Research**.  
-- 🎯 Currently hunting bugs on platforms like **HackerOne**, **Bugcrowd**, and **private programs**.  
-- ⚙️ Experienced with tools like **Burp Suite**, **Nmap**, **ffuf**, **dirsearch**, **Docker**, **WSL**, and **Wireshark**.  
-- 🧩 Enjoys solving **logic bugs**, **SSRF**, **JWT**, **CORS**, **Access Control**, and **Web Cache Poisoning**.  
-- 🧘‍♂️ When not hacking: Drawing, physics, martial arts, and philosophy.
+- **Penetration Tester (Part-time)** — HakTrak Networks, Oct 2026 – Present
+  - Web and API security testing on authorized client targets
+  - Findings documented with reproducible proof of concept and remediation guidance
+- **Cyber Security Engineer Intern** — HakTrak Networks Academy, Jul – Oct 2026
+  - Pentest track training; selected among trainees for real client engagements
+  - Certificate: Summer Internship 2026 – Pentest Track (HTA-2026-72298)
 
----
+## What I Focus On
 
-### 🧰 Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,html,js,php,docker,burpsuite" />
-</p>
+- Broken access control, IDOR, and business logic flaws
+- Authentication and session issues (OAuth, JWT)
+- SSRF, CORS misconfiguration, and web cache poisoning
+- Stored and reflected XSS
 
----
+## Practice
 
-### 🚀 Current Focus
-- 🕵️ Improving my **Bug Bounty methodology** and custom **automation scripts**.  
-- 🧪 Experimenting with **web cache poisoning** and **OAuth misconfigurations**.  
-- 🧱 Learning deeper **API security** and **advanced recon techniques**.
+- 166 PortSwigger Web Security Academy labs solved (Apprentice, Practitioner, and Expert levels)
+- Bug bounty research on self-hosted programs and private engagements
 
----
+## Tools
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kemoo&show_icons=true&theme=radical" alt="Kemoo's GitHub stats" width="450"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kemoo&layout=compact&theme=radical" width="350"/>
-</p>
+Burp Suite, ffuf, Nmap, dirsearch, Python, Linux, Docker, Wireshark
 
----
+## Links
 
-### 🧩 Let's Connect
-<p align="center">
-  <a href="https://www.linkedin.com/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>
-  <a href="https://tryhackme.com/p/Kemoo" target="_blank"><img src="https://assets.tryhackme.com/img/THMlogo.png" width="40"/></a>
-</p>
-
----
-
-<p align="center">
-  <i>“Hack with purpose, not chaos.”</i> 🕶️
-</p>
+- LinkedIn: https://www.linkedin.com/in/kareem-zanaty
+- TryHackMe: https://tryhackme.com/p/Kemoo
